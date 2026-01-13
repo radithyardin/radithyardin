@@ -1,11 +1,4 @@
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&animation=twinkling&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=gradient"  />
-</div>
-
-![ardin](img/github-header-banner.png)
-###
-
-<h2 align="center">🙌Hello Word!!!🙌</h2>
+<h2 align="center">Hello Word!!!🙌, I'm Radithya Ardin Sudrajat</h2>
 
 ###
 
@@ -17,7 +10,7 @@
 
 ###
 
-<h3 align="left">My Skills</h3>
+<h3 align="center">My Skills</h3>
 
 ###
 
@@ -37,8 +30,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
   <img width="12" />
   <img src="https://cdn.simpleicons.org/androidstudio/3DDC84" height="30" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/canva/00C4CC" height="30" alt="canva logo"  />
   <img width="12" />
   <img src="https://cdn.simpleicons.org/dart/0175C2" height="30" alt="dart logo"  />
   <img width="12" />
@@ -67,6 +58,8 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
   <img width="12" />
   <img src="https://cdn.simpleicons.org/android/3DDC84" height="30" alt="android logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="30" alt="canva logo"  />
 </div>
 
 ###
@@ -89,6 +82,5 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/radithyardin/radithyardin/output/pacman-contribution-graph.svg">
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/radithyardin/radithyardin/output/pacman-contribution-graph.svg">
 </picture>
-
 
 ###
