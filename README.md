@@ -1,86 +1,85 @@
-<h2 align="center">Hello Word!!!🙌, I'm Radithya Ardin Sudrajat</h2>
+<div align="center">
 
-###
+<img src="./img/github-header-banner.png" alt="Radithya Ardin Sudrajat — Front-End Developer, Web Designer, Cyber Security Enthusiast" width="100%" />
 
-<img align="right" height="150" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExc3UzdTJiaXJjcjEwb3pmZTk0MDk4a3A5MnJ4ZHNjeHR0ajU0Z2VxNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Cmr1OMJ2FN0B2/giphy.gif"  />
+<br />
 
-###
+<a href="https://github.com/radithyardin">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=FFCC00&center=true&vCenter=true&width=520&lines=%24+whoami+%E2%86%92+Ardin;Frontend+Developer+%C2%B7+React+%2B+Vite;Exploring+Laravel+%26+Cybersecurity;Learn.+Build.+Repeat." alt="typing intro" />
+</a>
 
-<p align="left">I'm a Front-End Developer and Web Designer focused on creating modern, responsive, and user-friendly web interfaces. I have a basic understanding of Cyber Security, particularly web application security</p>
+<br />
 
-###
+<img src="https://img.shields.io/badge/based_in-Jakarta,_ID-0d0d0d?style=flat-square&labelColor=0d0d0d&color=FFCC00" alt="Jakarta" />
+<img src="https://img.shields.io/badge/school-SMKN_46_Jakarta-0d0d0d?style=flat-square&labelColor=0d0d0d&color=FFCC00" alt="SMKN 46 Jakarta" />
+<img src="https://img.shields.io/badge/major-PPLG_%2F_RPL-0d0d0d?style=flat-square&labelColor=0d0d0d&color=FFCC00" alt="PPLG / RPL" />
+<img src="https://komarev.com/ghpvc/?username=radithyardin&style=flat-square&color=FFCC00&label=profile+views" alt="profile views" />
 
-<h3 align="center">My Skills</h3>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/androidstudio/3DDC84" height="30" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/dart/0175C2" height="30" alt="dart logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/flutter/02569B" height="30" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/git/F05032" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/github/181717" height="30" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/nextdotjs/000000" height="30" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/php/777BB4" height="30" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="30" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=powershell" height="30" alt="powershell logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vite" height="30" alt="vite logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/figma/F24E1E" height="30" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firefox/firefox-original.svg" height="30" alt="firefox logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/android/3DDC84" height="30" alt="android logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="30" alt="canva logo"  />
 </div>
 
-###
+<br />
 
-<h3 align="left">Contact with me</h3>
+### `~/about`
 
-###
+```yaml
+name:      Radithya Ardin Sudrajat   # call me Ardin
+role:      Frontend Developer
+focus:     building modern, responsive web apps
+learning:  [Backend Development, REST API, Databases, Cybersecurity]
+editor:    VS Code on Windows 11
+status:    learning. building. improving.
+```
 
-<div align="left">
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
+Saya suka membangun antarmuka web yang rapi dan responsif, sambil terus belajar
+bagaimana frontend dan backend saling terhubung, dan bagaimana membuatnya tetap aman.
+
+<br />
+
+### `~/stack`
+
+<p align="left">
+  <b>Frontend</b><br />
+  <img src="https://skillicons.dev/icons?i=react,vite,js,ts,html,css,tailwind,nextjs&theme=dark" alt="frontend stack" />
+</p>
+
+<p align="left">
+  <b>Backend &amp; Data</b><br />
+  <img src="https://skillicons.dev/icons?i=laravel,php,mysql,java,python&theme=dark" alt="backend stack" />
+</p>
+
+<p align="left">
+  <b>Tools</b><br />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux,powershell&theme=dark" alt="tools" />
+</p>
+
+<br />
+
+### `~/stats`
+
+<div align="center">
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=radithyardin&theme=github_dark" alt="GitHub stats" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=radithyardin&theme=github_dark" alt="top languages" />
+
+<img width="100%" src="https://streak-stats.demolab.com?user=radithyardin&theme=dark&hide_border=true&border_radius=12&background=0D0D0D&ring=FFCC00&fire=FFCC00&currStreakLabel=FFCC00&sideLabels=E6E6E6&dates=8B8B8B&stroke=2A2A2A" alt="contribution streak" />
+
 </div>
 
-###
+<br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/radithyardin/radithyardin/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/radithyardin/radithyardin/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/radithyardin/radithyardin/output/pacman-contribution-graph.svg">
+  <img alt="contribution graph animation" src="https://raw.githubusercontent.com/radithyardin/radithyardin/output/pacman-contribution-graph.svg" width="100%">
 </picture>
 
-###
+<br />
+
+<div align="center">
+
+```text
+radithya@github ~ $ echo "thanks for visiting"
+keep learning. keep building.
+```
+
+</div>
